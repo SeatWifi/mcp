@@ -18,7 +18,6 @@
     "travel",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://seatwifi.com/privacy",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
