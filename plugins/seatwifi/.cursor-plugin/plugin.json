@@ -10,7 +10,6 @@
   "homepage": "https://seatwifi.com/for-developers",
   "repository": "https://github.com/SeatWifi/mcp",
   "license": "MIT",
-  "logo": "assets/logo.png",
   "category": "integrations",
   "keywords": [
     "wifi",

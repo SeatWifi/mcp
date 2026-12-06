@@ -42,9 +42,7 @@
       "Which airlines have free Starlink WiFi?",
       "Is the WiFi on Qatar Airways fast enough for video calls?"
     ],
-    "brandColor": "#008f73",
-    "composerIcon": "./assets/logo.png",
-    "logo": "./assets/logo.png"
+    "brandColor": "#008f73"
   },
   "extensions": {
     "com.openai": {

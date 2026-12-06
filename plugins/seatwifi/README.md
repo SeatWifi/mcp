@@ -16,7 +16,6 @@ The server is read-only and needs no account. A paid SeatWiFi API key is optiona
 | `.codex-plugin/plugin.json`, `.mcp.json` | OpenAI Codex and the ChatGPT plugin directory |
 | `.grok-plugin/plugin.json`, `mcp.json` | Grok |
 | `skills/seatwifi-lookup/SKILL.md` | All four |
-| The logo image in `assets/` | All four (512 x 512 PNG, the same file the Claude directory scan accepted on 21 Nov 2026; do not replace it, or the directory refuses the version) |
 
 The marketplace files at the repository root (`.cursor-plugin/marketplace.json` and
 `.claude-plugin/marketplace.json`) point here. Keep `version` the same in all four manifests.
