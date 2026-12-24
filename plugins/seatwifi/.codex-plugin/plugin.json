@@ -1,6 +1,6 @@
 {
   "name": "seatwifi",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "In-flight WiFi data: provider by flight, airline or tail number, measured speeds, and Starlink rollout status. Read-only, no account needed.",
   "author": {
     "name": "SeatWiFi",
@@ -53,7 +53,7 @@
               "description": "Starlink odds for a flight number",
               "prompt": "Will UA1234 have Starlink WiFi on its next flight?",
               "tools_triggered": "get_wifi_facts",
-              "expected_behavior": "Gives the Starlink odds, the confidence level and a link to the SeatWiFi flight page"
+              "expected_behavior": "Gives the Starlink odds, the confidence level and the SeatWiFi flight page"
             },
             {
               "description": "WiFi provider and price for an airline",
@@ -63,7 +63,7 @@
             },
             {
               "description": "Starlink rollout progress",
-              "prompt": "Which airlines are installing Starlink right now?",
+              "prompt": "Which airlines are adding Starlink right now?",
               "tools_triggered": "get_rollouts",
               "expected_behavior": "Lists airlines with an in-progress rollout and their progress"
             },
