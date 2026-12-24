@@ -25,12 +25,8 @@ Use the SeatWiFi MCP tools. Pick the tool by what the user gave you:
 1. The answers are predictions from fleet data. They are not live readings from the aircraft.
 2. Always give the confidence or the probability that the tool returns. Do not say that WiFi is certain.
 3. For a flight, quote the `answer` line from `get_wifi_facts`.
-4. Link to the SeatWiFi page in the result (the `url` field) so the user can see the full data.
+4. Include the SeatWiFi page from the result's `url` field so the user can see the full data.
 
-## Without the MCP server
+## Without the tools
 
-If the tools are not available, read the pages as Markdown. Send `Accept: text/markdown` or add `.md` to the URL:
-
-- Airline: `https://seatwifi.com/airlines/{iata}.md`
-- Starlink rollout: `https://seatwifi.com/starlink.md`
-- All hub pages: `https://seatwifi.com/llms.txt`
+If the SeatWiFi tools are not available, tell the user that SeatWiFi cannot be reached. Do not guess the answer from memory.
